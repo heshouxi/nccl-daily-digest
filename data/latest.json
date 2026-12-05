@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-04T18:02:50+08:00",
+  "generated_at": "2026-12-05T09:03:00+08:00",
   "source": "combined_email.py",
   "blocks": [
     {
       "title": "本月到期事项",
-      "level": "warn",
+      "level": "info",
       "items": [
         {
           "text": "结果互认质控数据上传",
-          "meta": "5-10号 · 即将到期"
+          "meta": "5-10号 · 进行中"
         }
       ]
     },
@@ -150,7 +150,7 @@
         },
         {
           "text": "测试（）",
-          "meta": "已过期 24天"
+          "meta": "已过期 25天"
         }
       ]
     }
