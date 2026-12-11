@@ -1,17 +1,7 @@
 {
-  "generated_at": "2026-12-10T18:03:05+08:00",
+  "generated_at": "2026-12-11T09:02:48+08:00",
   "source": "combined_email.py",
   "blocks": [
-    {
-      "title": "本月到期事项",
-      "level": "info",
-      "items": [
-        {
-          "text": "结果互认质控数据上传",
-          "meta": "5-10号 · 进行中"
-        }
-      ]
-    },
     {
       "title": "工作临时待办",
       "level": "info",
@@ -158,7 +148,7 @@
         },
         {
           "text": "测试（）",
-          "meta": "已过期 30天"
+          "meta": "已过期 31天"
         }
       ]
     }
